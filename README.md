@@ -1,11 +1,10 @@
 <p align="left">
   <samp>{{ erKam | kæm }} · Döner kebab in developer form 🌯<br>
-  Software engineer and open sourcerer from Turkey 🇹🇷.</samp>
+  Software engineer and open sourcerer from Turkey 🇹🇷, founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀</samp>
 </p>
 
 <p align="left">
   <samp>
-    Founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀<br>
     Creator of <a href="https://github.com/slide-ng/slide.ng">slide.ng</a>, the <a href="https://angular-docs.tr">Turkish Angular docs</a>, <a href="https://github.com/erkamyaman/capacitor-foldable">Capacitor Foldable</a> and <a href="https://github.com/erkamyaman/angularians">Angularians</a><br>
     Co-creator of <a href="https://github.com/pangular-inspector/devtools">Pangular Inspector</a><br>
     Team member of <a href="https://github.com/x18n-dev/x18n/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">x18n</a><br>
