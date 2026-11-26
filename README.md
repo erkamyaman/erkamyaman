@@ -3,9 +3,14 @@
 </p>
 
 <p align="left">
-  <samp>Currently building <a href="https://github.com/erkamyaman/ngx-cloudflare">ngx-cloudflare</a></samp> , <samp><a href="https://github.com/erkamyaman/unslop-anything">unslop-anything</a></samp>, <samp><a href="https://github.com/erkamyaman/rust-anything">rust-anything</a></samp> and <a href="https://github.com/erkamyaman/safe-anything">safe-anything</a></samp>
+  <samp>
+    Founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀: rewrite your app in Rust, piece by piece, and prove it still behaves the same. 10k+ ⭐
+  </samp>
 </p>
 
+<p align="left">
+  <samp>Currently building <a href="https://github.com/erkamyaman/rust-anything">rust-anything</a>, <a href="https://github.com/erkamyaman/safe-anything">safe-anything</a>, <a href="https://github.com/erkamyaman/unslop-anything">unslop-anything</a> and <a href="https://github.com/erkamyaman/ngx-cloudflare">ngx-cloudflare</a></samp>
+</p>
 
 <p align="left">
   <samp>
