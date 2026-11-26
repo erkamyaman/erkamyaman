@@ -1,6 +1,9 @@
 <p align="left">
-  <samp>{{ erKam | kæm }} · Döner kebab in developer form 🌯<br>
-  Software engineer and open sourcerer from Turkey 🇹🇷, founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀</samp>
+  <samp>{{ erKam | kæm }} · Döner kebab in developer form 🌯</samp>
+</p>
+
+<p align="left">
+  <samp>Software engineer and open sourcerer from Turkey 🇹🇷, founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀</samp>
 </p>
 
 <p align="left">
