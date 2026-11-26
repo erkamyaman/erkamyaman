@@ -4,9 +4,21 @@
 
 <p align="left">
   <samp>
-    Founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀<br>
-    Currently building <a href="https://github.com/erkamyaman/ngx-cloudflare">ngx-cloudflare</a><br>
-    Also made <a href="https://github.com/slide-ng/slide.ng">slide.ng</a>, <a href="https://angularians.dev">Angularians</a> and the <a href="https://angular-docs.tr">Turkish Angular docs</a>, and I contribute to <a href="https://github.com/angular/angular/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">Angular</a>
+    Founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀: rewrite your app in Rust, piece by piece, and prove it still behaves the same. 10k+ ⭐
+  </samp>
+</p>
+
+<p align="left">
+  <samp>Currently building <a href="https://github.com/erkamyaman/ngx-cloudflare">ngx-cloudflare</a></samp>
+</p>
+
+<p align="left">
+  <samp>
+    Software engineer and open sourcerer from Turkey 🇹🇷.<br>
+    Creator of <a href="https://github.com/slide-ng/slide.ng">slide.ng</a>, the <a href="https://angular-docs.tr">Turkish Angular docs</a>, <a href="https://github.com/erkamyaman/capacitor-foldable">Capacitor Foldable</a> and <a href="https://github.com/erkamyaman/angularians">Angularians</a><br>
+    Co-creator of <a href="https://github.com/pangular-inspector/devtools">Pangular Inspector</a><br>
+    Team member of <a href="https://github.com/x18n-dev/x18n/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">x18n</a><br>
+    Contributing to <a href="https://github.com/angular/angular/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">Angular</a> and <a href="https://github.com/ng-native/ng-native/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">Angular Native</a>
   </samp>
 </p>
 
