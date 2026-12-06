@@ -1,5 +1,5 @@
 <p align="left">
-  <samp>{{ erKam | kæm }} · Döner kebab in developer form 🌯</samp>
+  <samp>{{ erKam | kæm }} · Döner kebab in software engineer form 🌯</samp>
 </p>
 
 <p align="left">
