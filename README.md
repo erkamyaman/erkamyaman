@@ -26,7 +26,7 @@
   <samp>
     <b>Services</b>: Custom Software Development · Application Development · Web Development · Mobile Application Development · iOS Development · Android Development · IT Consulting · Technical Writing · Public Speaking<br><br>
     I help teams move slow or risky code to Rust without breaking behavior, using Rust Anything, the open-source tool I built. Every port is checked against recorded runs of the original. I also build Ionic and Capacitor apps for iOS and Android (Angular, custom native plugins, foldable phone support with my Capacitor Foldable plugin), set up AI coding agents (MCP servers, agent skills) and give talks on open source.<br><br>
-    Remote or in Türkiye. Reach me at <a href="mailto:erkamyaman35@gmail.com">erkamyaman35@gmail.com</a> or on <a href="https://www.linkedin.com/services/page/6283b23491b5bbb44b/">LinkedIn</a>
+    Reach me at <a href="mailto:erkamyaman35@gmail.com">erkamyaman35@gmail.com</a> or on <a href="https://www.linkedin.com/services/page/6283b23491b5bbb44b/">LinkedIn</a>
   </samp>
 </p>
 
