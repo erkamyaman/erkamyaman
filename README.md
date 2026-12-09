@@ -7,7 +7,7 @@
 </p>
 
 <p align="left">
-  <samp>Currently building <a href="https://github.com/erkamyaman/angular-anything">sleepytoken</a></samp>
+  <samp>Currently building <a href="https://github.com/erkamyaman/sleepytoken">sleepytoken</a></samp>
 </p>
 
 <p align="left">
