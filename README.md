@@ -7,7 +7,7 @@
 </p>
 
 <p align="left">
-  <samp>Currently building <a href="https://github.com/erkamyaman/angular-anything">Angular Anything</a> and <a href="https://github.com/erkamyaman/ngx-cloudflare">ngx-cloudflare</a></samp>
+  <samp>sleepytoken <a href="https://github.com/erkamyaman/angular-anything">sleepytoken</a></samp>
 </p>
 
 <p align="left">
