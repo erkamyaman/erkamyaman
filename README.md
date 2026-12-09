@@ -24,6 +24,13 @@
 
 <p align="left">
   <samp>
+    Open for contract work: Rust migrations, Ionic and Capacitor apps for iOS and Android (with foldable support), Angular and React web apps, MCP servers and agent skills, talks.<br>
+    Reach me at <a href="mailto:erkamyaman35@gmail.com">erkamyaman35@gmail.com</a> or on <a href="https://www.linkedin.com/services/page/6283b23491b5bbb44b/">LinkedIn</a>
+  </samp>
+</p>
+
+<p align="left">
+  <samp>
     <a href="https://erkamyaman.dev">me</a> .
     <a href="https://erkamyaman.dev/projects">projects</a> .
     <a href="https://erkamyaman.dev/posts">blog</a> .
