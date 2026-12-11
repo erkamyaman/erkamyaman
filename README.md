@@ -32,3 +32,6 @@
     <a href="https://github.com/sponsors/erkamyaman">sponsor</a>
   </samp>
 </p>
+
+> [!IMPORTANT]
+> **No crypto token.** I have no coin or token, and never will. Any token using my name or one of my projects (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
