@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-  <samp>Software engineer from Turkey 🇹🇷, founder of <a href="https://github.com/erkamyaman/rust-anything">Rust Anything</a> 🦀<br>
+  <samp>Software engineer from Turkey 🇹🇷, founder of <a href="https://github.com/erkamyaman/rust-anything">Rust Anything</a> 🦀 (17k+ stars)<br>
   It ports apps to Rust and proves they still behave the same: <a href="https://github.com/erkamyaman/rust-anything/blob/main/docs/real-world.md#prettier">Prettier</a> 19x faster, <a href="https://www.npmjs.com/package/eslint-rs">ESLint</a> matching on all 10,585 runs</samp>
 </p>
 
