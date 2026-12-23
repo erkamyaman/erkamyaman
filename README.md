@@ -18,7 +18,8 @@
 
 <p align="left">
   <samp>
-    I move slow or risky code to Rust without breaking it. <a href="https://erkamyaman.dev/services/">Work with me</a>
+    I move slow or risky code to Rust without breaking it. <a href="https://erkamyaman.dev/services/">Work with me</a><br>
+    I give talks about open source, AI and tech, in English and Turkish. <a href="https://erkamyaman.dev/giving-talks/">Invite me to speak</a>
   </samp>
 </p>
 
