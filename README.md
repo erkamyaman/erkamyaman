@@ -9,7 +9,7 @@
 
 <p align="left">
   <samp>
-    Currently building <a href="https://github.com/erkamyaman/rustify">Rustify</a> and <a href="https://github.com/erkamyaman/is-agent-ready">is-agent-ready</a><br>
+    Currently building <a href="https://github.com/erkamyaman/rustify">Rustify</a>, <a href="https://github.com/erkamyaman/blood-native">Blood Native</a> and <a href="https://github.com/erkamyaman/is-agent-ready">is-agent-ready</a><br>
     Also made <a href="https://github.com/erkamyaman/sleepytoken">sleepytoken</a>, <a href="https://github.com/erkamyaman/unslop-anything">unslop-anything</a>, <a href="https://github.com/erkamyaman/safe-anything">safe-anything</a>, <a href="https://github.com/erkamyaman/rea-games">rea-games</a>, <a href="https://github.com/erkamyaman/capacitor-foldable">Capacitor Foldable</a> and a bunch of <a href="https://github.com/stars/erkamyaman/lists/angular-tools">Angular tools</a><br>
     Contributing to <a href="https://github.com/angular/angular/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">Angular</a> and <a href="https://github.com/coralogix/ng-native/pulls?q=sort%3Aupdated-desc+is%3Apr+state%3Aclosed+author%3Aerkamyaman">Angular Native</a><br>
     Member of <a href="https://openai.com/form/codex-for-oss/">Codex for Open Source</a> and <a href="https://claude.com/contact-sales/claude-for-oss">Claude for Open Source</a>
