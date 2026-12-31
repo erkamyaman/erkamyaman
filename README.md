@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-  <samp>Software engineer from Turkey 🇹🇷, founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀 (18k+ ⭐)<br>
+  <samp>Software engineer from Turkey 🇹🇷, founder of <a href="https://rustanything.ai">Rust Anything</a> 🦀 (19k ⭐)<br>
   It ports apps to Rust and proves they still behave the same</samp>
 </p>
 
